@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Porfolio de proyectos personales y experiencia profesional en desarrollo de producto.">
+  <title>Proyectos laborales | Don't Just exist.</title>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="catalogo.js"></script>
+  <script defer src="nombres-de-medios.js"></script>
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <a class="skip" href="#contenido">Saltar al contenido</a>
+  <header class="top"><div class="wrap bar">
+    <a class="brand" href="index.html" lang="en">Don't Just exist.</a>
+    <nav aria-label="Navegación principal">
+      <a href="index.html">Portada</a>
+      <a href="personal.html">Personal</a><a href="laboral.html" aria-current="page">Laboral</a><a href="contacto.html">Contacto</a>
+    </nav>
+  </div></header>
+  <main id="contenido" tabindex="-1">
+    <section class="page wrap work" id="laboral" aria-labelledby="laboral-title">
+      <header class="section-head"><p class="label">EXPERIENCIA PROFESIONAL</p><h2 id="laboral-title">Proyectos laborales</h2><p>Diseño hardware, electrónica y mecánica para robots móviles y productos IoT. Mi trabajo combina diseño de PCB, prototipado e integración de sensores, comunicaciones y alimentación.</p></header>
+      <div id="laboral-list"></div>
+      <section class="career" aria-labelledby="career-title">
+        <h3 id="career-title">Trayectoria profesional</h3>
+        <article><p class="label">DIC 2025 – ACTUALIDAD</p><h4>Alisys Robotics</h4><p>Responsable de diseño de hardware. Lidero el desarrollo electrónico y mecánico para robots móviles, desde el chasis y sus componentes hasta la integración de sensores, comunicaciones y sistemas de alimentación y baterías.</p></article>
+        <article><p class="label">SEP 2025 – DIC 2025</p><h4>Tecnobit–Grupo Oesía</h4><p>Ingeniero de diseño de hardware.</p></article>
+        <article><p class="label">DIC 2021 – SEP 2025</p><h4>Skylife Engineering</h4><p>Responsable de Hardware y CAD. Diseñé hardware, firmware y envolventes de productos para sistemas de posicionamiento 3D en interiores.</p></article>
+        <article><p class="label">NOV 2016 – NOV 2021</p><h4>Wellness TechGroup</h4><p>Ingeniero de desarrollo de hardware y diseño 3D. Trabajé en productos IoT desde la idea inicial hasta las pruebas de equipo, con diseño electrónico en Autodesk Eagle, firmware básico y modelado de carcasas.</p></article>
+        <article><p class="label">SEP 2015 – MAR 2016</p><h4>Wellness Smart Cities</h4><p>Ingeniero de diseño de hardware en prácticas. Diseñé PCB y colaboré en la fabricación, el diagnóstico y la reparación de electrónica para eficiencia energética y telegestión de alumbrado.</p></article>
+        <a class="official" href="https://www.linkedin.com/in/daniel-aparicio-v%C3%A1zquez-9776aa84/" target="_blank" rel="noopener">Ver experiencia en LinkedIn</a>
+      </section>
+    </section>
+  </main>
+  <footer class="wrap foot"><a class="brand" href="index.html" lang="en">Don't Just exist.</a><a href="index.html">Volver al inicio</a></footer>
+  <dialog id="visor" aria-labelledby="visor-title">
+    <div class="dialog-head"><h2 id="visor-title"></h2><button type="button" id="cerrar">Cerrar</button></div>
+    <div id="visor-media" class="project-gallery" aria-label="Fotos y vídeos del proyecto"></div>
+    <div id="visor-info" class="dialog-info"></div>
+  </dialog>
+  <dialog id="ampliacion" aria-labelledby="ampliacion-title">
+    <div class="dialog-head"><h2 id="ampliacion-title"></h2><button type="button" id="cerrar-ampliacion">Volver al mosaico</button></div>
+    <div id="ampliacion-media" class="viewer"></div>
+  </dialog>
+</body>
+</html>

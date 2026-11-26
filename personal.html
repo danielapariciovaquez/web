@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Porfolio de proyectos personales y experiencia profesional en desarrollo de producto.">
+  <title>Proyectos personales | Don't Just exist.</title>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="catalogo.js"></script>
+  <script defer src="nombres-de-medios.js"></script>
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <a class="skip" href="#contenido">Saltar al contenido</a>
+  <header class="top"><div class="wrap bar">
+    <a class="brand" href="index.html" lang="en">Don't Just exist.</a>
+    <nav aria-label="Navegación principal">
+      <a href="index.html">Portada</a>
+      <a href="personal.html" aria-current="page">Personal</a><a href="laboral.html">Laboral</a><a href="contacto.html">Contacto</a>
+    </nav>
+  </div></header>
+  <main id="contenido" tabindex="-1">
+    <section class="page wrap" id="personal" aria-labelledby="personal-title">
+      <header class="section-head"><p class="label">TALLER PERSONAL</p><h2 id="personal-title">Proyectos personales</h2><p>Diseño y fabrico estos proyectos en mi propio taller. Trabajo principalmente con Autodesk Fusion, impresión 3D y materiales de uso común.</p></header>
+      <nav class="filters" id="categorias" aria-label="Categorías de proyectos personales"></nav>
+      <div id="personal-list"></div>
+    </section>
+  </main>
+  <footer class="wrap foot"><a class="brand" href="index.html" lang="en">Don't Just exist.</a><a href="index.html">Volver al inicio</a></footer>
+  <dialog id="visor" aria-labelledby="visor-title">
+    <div class="dialog-head"><h2 id="visor-title"></h2><button type="button" id="cerrar">Cerrar</button></div>
+    <div id="visor-media" class="project-gallery" aria-label="Fotos y vídeos del proyecto"></div>
+    <div id="visor-info" class="dialog-info"></div>
+  </dialog>
+  <dialog id="ampliacion" aria-labelledby="ampliacion-title">
+    <div class="dialog-head"><h2 id="ampliacion-title"></h2><button type="button" id="cerrar-ampliacion">Volver al mosaico</button></div>
+    <div id="ampliacion-media" class="viewer"></div>
+  </dialog>
+</body>
+</html>
